@@ -1,0 +1,8 @@
+{
+    "port": "3469",
+    "database": {
+        "port": "3569",
+        "username": "root",
+        "password": ""
+    }
+}
